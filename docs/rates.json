@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ok",
   "source_url": "https://acuonline.mortgagewebcenter.com/responsive/#/ApplyNow",
-  "checked_at": "2026-12-01T23:57:35.877Z",
+  "checked_at": "2026-12-02T16:36:00.539Z",
   "products": {
     "fixed_30": {
       "rate_percent": 7.25,
@@ -10,7 +10,7 @@
     },
     "arm_1515": {
       "rate_percent": 6.25,
-      "apr_percent": 6.402
+      "apr_percent": 6.423
     }
   }
 }
